@@ -60,7 +60,7 @@
 - Ability to change skin (face) color
 - Lots of internal refactoring
 
-## 3.8.14
+## 3.8.14 (january 2014)
 - Negative points for comitting suicide
 
 ## 3.8.13
