@@ -1,22 +1,22 @@
-### Health (positive)
+#### Health (positive)
 
-### Health (negative)
+#### Health (negative)
 
-### Full health
+#### Full health
 
-### Fast reload
+#### Fast reload
 
-### Powerful shots
+#### Powerful shots
 
-### Invulnerability
+#### Invulnerability
 
-### Bullets
+#### Bullets
 
-### Fast movement
+#### Fast movement
 
-### Invisibility
+#### Invisibility
 
-### Splitfire
+#### Splitfire
 
-### Vampire shots
+#### Vampire shots
 
