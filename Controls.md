@@ -1,5 +1,3 @@
-> Under construction...
-
 Currently the game supports up-to 10 joypads and up-to 4 players playing on a single keyboard.
 
 ### Keyboard
