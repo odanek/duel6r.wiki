@@ -38,13 +38,13 @@ Levels are saved in JSON format and there is an [HTML5 level editor](https://git
 
 ## Future plans and milestones
 
-- Upgrading the graphics backend to support OpenGL ES 2 and OpenGL 3 and newer
-- Rewriting the remaining parts of original C code with global functions and variables using modern object-oriented code
+- PARTLY DONE: Upgrading the graphics backend to support OpenGL ES 2 and OpenGL 4 and newer
+- MOSTLY DONE: Rewriting the remaining parts of original C code with global functions and variables using modern object-oriented code
 - Providing extension API for weapons, players and other game attributes
-- Collision detection and physics
-- Font rendering using TTF fonts
+- PARTLY DONE: Collision detection and physics
 - Team play
-- Compute opponents - AI
+- AI
+- Scripting - LUA, AngelScript
 - Network play
 
 ## Contact
